@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.venv/
+# model outputs, checkpoints and caches are produced by the scripts
+*.npz
+*.npy
+*.pt
+*.pth
+*.safetensors
+logs/
+*.log
+# run outputs written next to the scripts
+reproduce/cells_*/
+reproduce/data_*/
+reproduce/results/
+reproduce/tmp/
+experiments/results_clip_*/
+experiments/fullft_bench/cells/
+experiments/fullft_bench/ckpts/
