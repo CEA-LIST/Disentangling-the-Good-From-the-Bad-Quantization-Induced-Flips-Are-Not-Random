@@ -1,0 +1,2569 @@
+[
+ {
+  "label": "grid_ViT_B_32_openai_eurosat_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_32_openai_eurosat_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "MODEL": "ViT-B-32",
+   "PRETRAINED": "openai",
+   "DATASET": "eurosat",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "64",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_ViT_B_32_openai_gtsrb_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_32_openai_gtsrb_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "MODEL": "ViT-B-32",
+   "PRETRAINED": "openai",
+   "DATASET": "gtsrb",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "64",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_ViT_B_32_openai_svhn_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_32_openai_svhn_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "MODEL": "ViT-B-32",
+   "PRETRAINED": "openai",
+   "DATASET": "svhn",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "64",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_ViT_B_32_openai_fashionmnist_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_32_openai_fashionmnist_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "MODEL": "ViT-B-32",
+   "PRETRAINED": "openai",
+   "DATASET": "fashionmnist",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "64",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_ViT_B_32_openai_cifar10_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_32_openai_cifar10_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "MODEL": "ViT-B-32",
+   "PRETRAINED": "openai",
+   "DATASET": "cifar10",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "64",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_ViT_B_32_openai_flowers_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_32_openai_flowers_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "MODEL": "ViT-B-32",
+   "PRETRAINED": "openai",
+   "DATASET": "flowers",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "64",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_ViT_B_32_openai_cifar100_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_32_openai_cifar100_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "MODEL": "ViT-B-32",
+   "PRETRAINED": "openai",
+   "DATASET": "cifar100",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "64",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_ViT_B_32_openai_pets_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_32_openai_pets_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "MODEL": "ViT-B-32",
+   "PRETRAINED": "openai",
+   "DATASET": "pets",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "64",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_ViT_B_32_openai_imagenet1k_val50k_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_32_openai_imagenet1k_val50k_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "MODEL": "ViT-B-32",
+   "PRETRAINED": "openai",
+   "DATASET": "imagenet1k_val50k",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "100",
+   "LR": "1e-6",
+   "BATCH": "64",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 1200
+ },
+ {
+  "label": "grid_ViT_B_16_openai_eurosat_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_16_openai_eurosat_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "eurosat",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 600
+ },
+ {
+  "label": "grid_ViT_B_16_openai_gtsrb_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_16_openai_gtsrb_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "gtsrb",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 600
+ },
+ {
+  "label": "grid_ViT_B_16_openai_svhn_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_16_openai_svhn_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "svhn",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 600
+ },
+ {
+  "label": "grid_ViT_B_16_openai_fashionmnist_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_16_openai_fashionmnist_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "fashionmnist",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 600
+ },
+ {
+  "label": "grid_ViT_B_16_openai_cifar10_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_16_openai_cifar10_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "cifar10",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 600
+ },
+ {
+  "label": "grid_ViT_B_16_openai_flowers_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_16_openai_flowers_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "flowers",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 600
+ },
+ {
+  "label": "grid_ViT_B_16_openai_cifar100_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_16_openai_cifar100_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "cifar100",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "32",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_ViT_B_16_openai_pets_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_16_openai_pets_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "pets",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 600
+ },
+ {
+  "label": "grid_ViT_B_16_openai_imagenet1k_val50k_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_16_openai_imagenet1k_val50k_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "imagenet1k_val50k",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "100",
+   "LR": "1e-6",
+   "BATCH": "32",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 1200
+ },
+ {
+  "label": "grid_ViT_L_14_openai_eurosat_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_L_14_openai_eurosat_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-L-14",
+   "PRETRAINED": "openai",
+   "DATASET": "eurosat",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "12",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 420
+ },
+ {
+  "label": "grid_ViT_L_14_openai_gtsrb_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_L_14_openai_gtsrb_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-L-14",
+   "PRETRAINED": "openai",
+   "DATASET": "gtsrb",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "12",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 420
+ },
+ {
+  "label": "grid_ViT_L_14_openai_svhn_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_L_14_openai_svhn_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-L-14",
+   "PRETRAINED": "openai",
+   "DATASET": "svhn",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "12",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 420
+ },
+ {
+  "label": "grid_ViT_L_14_openai_fashionmnist_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_L_14_openai_fashionmnist_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-L-14",
+   "PRETRAINED": "openai",
+   "DATASET": "fashionmnist",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "12",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 420
+ },
+ {
+  "label": "grid_ViT_L_14_openai_cifar10_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_L_14_openai_cifar10_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-L-14",
+   "PRETRAINED": "openai",
+   "DATASET": "cifar10",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "12",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 420
+ },
+ {
+  "label": "grid_ViT_L_14_openai_flowers_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_L_14_openai_flowers_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-L-14",
+   "PRETRAINED": "openai",
+   "DATASET": "flowers",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "12",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 420
+ },
+ {
+  "label": "grid_ViT_L_14_openai_cifar100_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_L_14_openai_cifar100_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-L-14",
+   "PRETRAINED": "openai",
+   "DATASET": "cifar100",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "12",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 420
+ },
+ {
+  "label": "grid_ViT_L_14_openai_pets_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_L_14_openai_pets_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-L-14",
+   "PRETRAINED": "openai",
+   "DATASET": "pets",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "12",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 420
+ },
+ {
+  "label": "grid_ViT_L_14_openai_imagenet1k_val50k_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_L_14_openai_imagenet1k_val50k_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-L-14",
+   "PRETRAINED": "openai",
+   "DATASET": "imagenet1k_val50k",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "12",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 2400
+ },
+ {
+  "label": "grid_ViT_L_14_laion2b_s32b_b82k_eurosat_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_L_14_laion2b_s32b_b82k_eurosat_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-L-14",
+   "PRETRAINED": "laion2b_s32b_b82k",
+   "DATASET": "eurosat",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "12",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 420
+ },
+ {
+  "label": "grid_ViT_L_14_laion2b_s32b_b82k_gtsrb_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_L_14_laion2b_s32b_b82k_gtsrb_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-L-14",
+   "PRETRAINED": "laion2b_s32b_b82k",
+   "DATASET": "gtsrb",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "12",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 420
+ },
+ {
+  "label": "grid_ViT_L_14_laion2b_s32b_b82k_svhn_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_L_14_laion2b_s32b_b82k_svhn_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-L-14",
+   "PRETRAINED": "laion2b_s32b_b82k",
+   "DATASET": "svhn",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "12",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 420
+ },
+ {
+  "label": "grid_ViT_L_14_laion2b_s32b_b82k_fashionmnist_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_L_14_laion2b_s32b_b82k_fashionmnist_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-L-14",
+   "PRETRAINED": "laion2b_s32b_b82k",
+   "DATASET": "fashionmnist",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "12",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 420
+ },
+ {
+  "label": "grid_ViT_L_14_laion2b_s32b_b82k_cifar10_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_L_14_laion2b_s32b_b82k_cifar10_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-L-14",
+   "PRETRAINED": "laion2b_s32b_b82k",
+   "DATASET": "cifar10",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "12",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 420
+ },
+ {
+  "label": "grid_ViT_L_14_laion2b_s32b_b82k_flowers_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_L_14_laion2b_s32b_b82k_flowers_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-L-14",
+   "PRETRAINED": "laion2b_s32b_b82k",
+   "DATASET": "flowers",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "12",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 420
+ },
+ {
+  "label": "grid_ViT_L_14_laion2b_s32b_b82k_cifar100_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_L_14_laion2b_s32b_b82k_cifar100_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-L-14",
+   "PRETRAINED": "laion2b_s32b_b82k",
+   "DATASET": "cifar100",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "12",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 420
+ },
+ {
+  "label": "grid_ViT_L_14_laion2b_s32b_b82k_pets_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_L_14_laion2b_s32b_b82k_pets_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-L-14",
+   "PRETRAINED": "laion2b_s32b_b82k",
+   "DATASET": "pets",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "12",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 420
+ },
+ {
+  "label": "grid_ViT_L_14_laion2b_s32b_b82k_imagenet1k_val50k_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_L_14_laion2b_s32b_b82k_imagenet1k_val50k_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-L-14",
+   "PRETRAINED": "laion2b_s32b_b82k",
+   "DATASET": "imagenet1k_val50k",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "12",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 2400
+ },
+ {
+  "label": "grid_ViT_B_16_dfn2b_eurosat_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_16_dfn2b_eurosat_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "dfn2b",
+   "DATASET": "eurosat",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "32",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_ViT_B_16_dfn2b_gtsrb_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_16_dfn2b_gtsrb_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "dfn2b",
+   "DATASET": "gtsrb",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "32",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_ViT_B_16_dfn2b_svhn_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_16_dfn2b_svhn_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "dfn2b",
+   "DATASET": "svhn",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "32",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_ViT_B_16_dfn2b_fashionmnist_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_16_dfn2b_fashionmnist_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "dfn2b",
+   "DATASET": "fashionmnist",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "32",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_ViT_B_16_dfn2b_cifar10_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_16_dfn2b_cifar10_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "dfn2b",
+   "DATASET": "cifar10",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "32",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_ViT_B_16_dfn2b_flowers_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_16_dfn2b_flowers_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "dfn2b",
+   "DATASET": "flowers",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "32",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_ViT_B_16_dfn2b_cifar100_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_16_dfn2b_cifar100_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "dfn2b",
+   "DATASET": "cifar100",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "32",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_ViT_B_16_dfn2b_pets_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_16_dfn2b_pets_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "dfn2b",
+   "DATASET": "pets",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "32",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_ViT_B_16_dfn2b_imagenet1k_val50k_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_16_dfn2b_imagenet1k_val50k_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "dfn2b",
+   "DATASET": "imagenet1k_val50k",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "32",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 1200
+ },
+ {
+  "label": "grid_ViT_B_16_openai_stl10_w8a8",
+  "outputs": [
+   "cells_grid/clip_ViT_B_16_openai_stl10_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "stl10",
+   "OUT_DIR": "cells_grid"
+  },
+  "est_seconds": 840
+ },
+ {
+  "label": "grid_slice_in100",
+  "outputs": [
+   "cells_grid/clip_ViT_B_32_openai_imagenet100_qat_cc3m_contrast_preproj_w8a8.npz",
+   "cells_grid/clip_ViT_B_16_openai_imagenet100_qat_cc3m_contrast_preproj_w8a8.npz",
+   "cells_grid/clip_ViT_L_14_openai_imagenet100_qat_cc3m_contrast_preproj_w8a8.npz",
+   "cells_grid/clip_ViT_L_14_laion2b_s32b_b82k_imagenet100_qat_cc3m_contrast_preproj_w8a8.npz",
+   "cells_grid/clip_ViT_B_16_dfn2b_imagenet100_qat_cc3m_contrast_preproj_w8a8.npz",
+   "cells_grid/clip_ViT_B_32_openai_imagenet100_qat_cc3m_contrast_preproj_w6a8.npz",
+   "cells_grid/clip_ViT_B_16_openai_imagenet100_qat_cc3m_contrast_preproj_w6a8.npz",
+   "cells_grid/clip_ViT_L_14_openai_imagenet100_qat_cc3m_contrast_preproj_w6a8.npz",
+   "cells_grid/clip_ViT_L_14_laion2b_s32b_b82k_imagenet100_qat_cc3m_contrast_preproj_w6a8.npz",
+   "cells_grid/clip_ViT_B_16_dfn2b_imagenet100_qat_cc3m_contrast_preproj_w6a8.npz"
+  ],
+  "command": [
+   "python",
+   "slice_in100.py",
+   "cells_grid"
+  ],
+  "env": {},
+  "est_seconds": 600
+ },
+ {
+  "label": "grid_in1k_lr5_ViT_B_32_w8a8",
+  "outputs": [
+   "cells_grid_in1k_lr5/clip_ViT_B_32_openai_imagenet1k_val50k_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "MODEL": "ViT-B-32",
+   "PRETRAINED": "openai",
+   "DATASET": "imagenet1k_val50k",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "100",
+   "LR": "5e-6",
+   "BATCH": "64",
+   "OUT_DIR": "cells_grid_in1k_lr5"
+  },
+  "est_seconds": 1200
+ },
+ {
+  "label": "grid_in1k_lr5_ViT_B_16_w8a8",
+  "outputs": [
+   "cells_grid_in1k_lr5/clip_ViT_B_16_openai_imagenet1k_val50k_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "imagenet1k_val50k",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "100",
+   "LR": "5e-6",
+   "BATCH": "32",
+   "OUT_DIR": "cells_grid_in1k_lr5"
+  },
+  "est_seconds": 1200
+ },
+ {
+  "label": "grid_in1k_lr5_slice_in100",
+  "outputs": [
+   "cells_grid_in1k_lr5/clip_ViT_B_32_openai_imagenet100_qat_cc3m_contrast_preproj_w8a8.npz",
+   "cells_grid_in1k_lr5/clip_ViT_B_32_openai_imagenet100_qat_cc3m_contrast_preproj_w6a8.npz",
+   "cells_grid_in1k_lr5/clip_ViT_B_16_openai_imagenet100_qat_cc3m_contrast_preproj_w8a8.npz",
+   "cells_grid_in1k_lr5/clip_ViT_B_16_openai_imagenet100_qat_cc3m_contrast_preproj_w6a8.npz"
+  ],
+  "command": [
+   "python",
+   "slice_in100.py",
+   "cells_grid_in1k_lr5"
+  ],
+  "env": {},
+  "est_seconds": 600
+ },
+ {
+  "label": "grid_dfn_qg_eurosat_w8a8",
+  "outputs": [
+   "cells_grid_dfn_qg/clip_ViT_B_16_dfn2b_eurosat_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "dfn2b",
+   "DATASET": "eurosat",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "32",
+   "OUT_DIR": "cells_grid_dfn_qg",
+   "FORCE_QG": "1"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_dfn_qg_gtsrb_w8a8",
+  "outputs": [
+   "cells_grid_dfn_qg/clip_ViT_B_16_dfn2b_gtsrb_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "dfn2b",
+   "DATASET": "gtsrb",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "32",
+   "OUT_DIR": "cells_grid_dfn_qg",
+   "FORCE_QG": "1"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_dfn_qg_svhn_w8a8",
+  "outputs": [
+   "cells_grid_dfn_qg/clip_ViT_B_16_dfn2b_svhn_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "dfn2b",
+   "DATASET": "svhn",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "32",
+   "OUT_DIR": "cells_grid_dfn_qg",
+   "FORCE_QG": "1"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_dfn_qg_fashionmnist_w8a8",
+  "outputs": [
+   "cells_grid_dfn_qg/clip_ViT_B_16_dfn2b_fashionmnist_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "dfn2b",
+   "DATASET": "fashionmnist",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "32",
+   "OUT_DIR": "cells_grid_dfn_qg",
+   "FORCE_QG": "1"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_dfn_qg_cifar10_w8a8",
+  "outputs": [
+   "cells_grid_dfn_qg/clip_ViT_B_16_dfn2b_cifar10_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "dfn2b",
+   "DATASET": "cifar10",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "32",
+   "OUT_DIR": "cells_grid_dfn_qg",
+   "FORCE_QG": "1"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_dfn_qg_flowers_w8a8",
+  "outputs": [
+   "cells_grid_dfn_qg/clip_ViT_B_16_dfn2b_flowers_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "dfn2b",
+   "DATASET": "flowers",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "32",
+   "OUT_DIR": "cells_grid_dfn_qg",
+   "FORCE_QG": "1"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_dfn_qg_cifar100_w8a8",
+  "outputs": [
+   "cells_grid_dfn_qg/clip_ViT_B_16_dfn2b_cifar100_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "dfn2b",
+   "DATASET": "cifar100",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "32",
+   "OUT_DIR": "cells_grid_dfn_qg",
+   "FORCE_QG": "1"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_dfn_qg_pets_w8a8",
+  "outputs": [
+   "cells_grid_dfn_qg/clip_ViT_B_16_dfn2b_pets_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "dfn2b",
+   "DATASET": "pets",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "32",
+   "OUT_DIR": "cells_grid_dfn_qg",
+   "FORCE_QG": "1"
+  },
+  "est_seconds": 300
+ },
+ {
+  "label": "grid_dfn_qg_imagenet1k_val50k_w8a8",
+  "outputs": [
+   "cells_grid_dfn_qg/clip_ViT_B_16_dfn2b_imagenet1k_val50k_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "dfn2b",
+   "DATASET": "imagenet1k_val50k",
+   "BITS": "8",
+   "W_BITS": "8",
+   "A_BITS": "8",
+   "N_ITERS": "50",
+   "LR": "1e-6",
+   "BATCH": "32",
+   "OUT_DIR": "cells_grid_dfn_qg",
+   "FORCE_QG": "1"
+  },
+  "est_seconds": 1200
+ },
+ {
+  "label": "grid_dfn_qg_slice_in100",
+  "outputs": [
+   "cells_grid_dfn_qg/clip_ViT_B_16_dfn2b_imagenet100_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "slice_in100.py",
+   "cells_grid_dfn_qg"
+  ],
+  "env": {},
+  "est_seconds": 600
+ },
+ {
+  "label": "score_grid",
+  "outputs": [
+   "results/scores_bank/grid/done"
+  ],
+  "env": {
+   "SEEDS": "0",
+   "SCRIPT": "score_bank.py",
+   "OUT": "$REPRO/results/scores_bank/grid",
+   "DISFLIPS_SRC": "$REPRO/../src",
+   "BANK_DIR": "$REPRO/../feature_bank"
+  },
+  "est_seconds": 3600,
+  "command": [
+   "bash",
+   "-c",
+   "cd \"$REPRO\" && python run_pool.py \"$REPRO/cells_grid/*_w8a8.npz\" && touch $REPRO/results/scores_bank/grid/done"
+  ]
+ },
+ {
+  "label": "score_grid_in1k_lr5",
+  "outputs": [
+   "results/scores_bank/in1k_lr5/done"
+  ],
+  "env": {
+   "SEEDS": "0",
+   "SCRIPT": "score_bank.py",
+   "OUT": "$REPRO/results/scores_bank/in1k_lr5",
+   "DISFLIPS_SRC": "$REPRO/../src",
+   "BANK_DIR": "$REPRO/../feature_bank"
+  },
+  "est_seconds": 3600,
+  "command": [
+   "bash",
+   "-c",
+   "cd \"$REPRO\" && python run_pool.py \"$REPRO/cells_grid_in1k_lr5/*_w8a8.npz\" && touch $REPRO/results/scores_bank/in1k_lr5/done"
+  ]
+ },
+ {
+  "label": "score_grid_dfn_qg",
+  "outputs": [
+   "results/scores_bank/dfn_qg/done"
+  ],
+  "env": {
+   "SEEDS": "0",
+   "SCRIPT": "score_bank.py",
+   "OUT": "$REPRO/results/scores_bank/dfn_qg",
+   "DISFLIPS_SRC": "$REPRO/../src",
+   "BANK_DIR": "$REPRO/../feature_bank"
+  },
+  "est_seconds": 3600,
+  "command": [
+   "bash",
+   "-c",
+   "cd \"$REPRO\" && python run_pool.py \"$REPRO/cells_grid_dfn_qg/*_w8a8.npz\" && touch $REPRO/results/scores_bank/dfn_qg/done"
+  ]
+ },
+ {
+  "label": "merge_grid_in1k_lr5",
+  "command": [
+   "python",
+   "merge_scores.py",
+   "results/scores_bank/grid",
+   "results/scores_bank/in1k_lr5",
+   "results/scores_bank/grid_lr5",
+   "_w8a8__"
+  ],
+  "env": {},
+  "est_seconds": 10,
+  "outputs": [
+   "results/scores_bank/grid_lr5/clip_ViT_B_16_dfn2b_cifar10_qat_cc3m_contrast_preproj_w8a8__s0.json"
+  ]
+ },
+ {
+  "label": "merge_grid_final",
+  "command": [
+   "python",
+   "merge_scores.py",
+   "results/scores_bank/grid_lr5",
+   "results/scores_bank/dfn_qg",
+   "results/scores_bank/grid_final",
+   "_w8a8__"
+  ],
+  "env": {},
+  "est_seconds": 10,
+  "outputs": [
+   "results/scores_bank/grid_final/clip_ViT_B_16_dfn2b_cifar10_qat_cc3m_contrast_preproj_w8a8__s0.json"
+  ]
+ },
+ {
+  "label": "det_draw1_b16_cifar10",
+  "outputs": [
+   "cells_det_draws/d1/clip_ViT_B_16_openai_cifar10_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "cifar10",
+   "OUT_DIR": "cells_det_draws/d1"
+  },
+  "est_seconds": 900
+ },
+ {
+  "label": "det_draw1_b16_stl10",
+  "outputs": [
+   "cells_det_draws/d1/clip_ViT_B_16_openai_stl10_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "stl10",
+   "OUT_DIR": "cells_det_draws/d1"
+  },
+  "est_seconds": 900
+ },
+ {
+  "label": "det_draw1_b16_pets",
+  "outputs": [
+   "cells_det_draws/d1/clip_ViT_B_16_openai_pets_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "pets",
+   "OUT_DIR": "cells_det_draws/d1"
+  },
+  "est_seconds": 900
+ },
+ {
+  "label": "det_draw1_b16_flowers",
+  "outputs": [
+   "cells_det_draws/d1/clip_ViT_B_16_openai_flowers_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "flowers",
+   "OUT_DIR": "cells_det_draws/d1"
+  },
+  "est_seconds": 900
+ },
+ {
+  "label": "det_pool1",
+  "command": [
+   "bash",
+   "-c",
+   "set -o pipefail; mkdir -p $REPRO/cells_det_draws/d1/pool && ln -sfn $REPRO/cells_grid/clip_ViT_B_32_openai_cifar10_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d1/pool/ && ln -sfn $REPRO/cells_grid/clip_ViT_B_32_openai_pets_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d1/pool/ && ln -sfn $REPRO/cells_grid/clip_ViT_B_32_openai_flowers_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d1/pool/ && ln -sfn $REPRO/cells_det_draws/d1/clip_ViT_B_16_openai_cifar10_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d1/pool/ && ln -sfn $REPRO/cells_det_draws/d1/clip_ViT_B_16_openai_stl10_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d1/pool/ && ln -sfn $REPRO/cells_det_draws/d1/clip_ViT_B_16_openai_pets_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d1/pool/ && ln -sfn $REPRO/cells_det_draws/d1/clip_ViT_B_16_openai_flowers_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d1/pool/"
+  ],
+  "env": {},
+  "est_seconds": 5,
+  "outputs": [
+   "cells_det_draws/d1/pool/clip_ViT_B_16_openai_flowers_qat_cc3m_contrast_preproj_w8a8.npz"
+  ]
+ },
+ {
+  "label": "det_draw2_b16_cifar10",
+  "outputs": [
+   "cells_det_draws/d2/clip_ViT_B_16_openai_cifar10_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "cifar10",
+   "OUT_DIR": "cells_det_draws/d2"
+  },
+  "est_seconds": 900
+ },
+ {
+  "label": "det_draw2_b16_stl10",
+  "outputs": [
+   "cells_det_draws/d2/clip_ViT_B_16_openai_stl10_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "stl10",
+   "OUT_DIR": "cells_det_draws/d2"
+  },
+  "est_seconds": 900
+ },
+ {
+  "label": "det_draw2_b16_pets",
+  "outputs": [
+   "cells_det_draws/d2/clip_ViT_B_16_openai_pets_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "pets",
+   "OUT_DIR": "cells_det_draws/d2"
+  },
+  "est_seconds": 900
+ },
+ {
+  "label": "det_draw2_b16_flowers",
+  "outputs": [
+   "cells_det_draws/d2/clip_ViT_B_16_openai_flowers_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "flowers",
+   "OUT_DIR": "cells_det_draws/d2"
+  },
+  "est_seconds": 900
+ },
+ {
+  "label": "det_pool2",
+  "command": [
+   "bash",
+   "-c",
+   "set -o pipefail; mkdir -p $REPRO/cells_det_draws/d2/pool && ln -sfn $REPRO/cells_grid/clip_ViT_B_32_openai_cifar10_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d2/pool/ && ln -sfn $REPRO/cells_grid/clip_ViT_B_32_openai_pets_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d2/pool/ && ln -sfn $REPRO/cells_grid/clip_ViT_B_32_openai_flowers_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d2/pool/ && ln -sfn $REPRO/cells_det_draws/d2/clip_ViT_B_16_openai_cifar10_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d2/pool/ && ln -sfn $REPRO/cells_det_draws/d2/clip_ViT_B_16_openai_stl10_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d2/pool/ && ln -sfn $REPRO/cells_det_draws/d2/clip_ViT_B_16_openai_pets_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d2/pool/ && ln -sfn $REPRO/cells_det_draws/d2/clip_ViT_B_16_openai_flowers_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d2/pool/"
+  ],
+  "env": {},
+  "est_seconds": 5,
+  "outputs": [
+   "cells_det_draws/d2/pool/clip_ViT_B_16_openai_flowers_qat_cc3m_contrast_preproj_w8a8.npz"
+  ]
+ },
+ {
+  "label": "det_draw3_b16_cifar10",
+  "outputs": [
+   "cells_det_draws/d3/clip_ViT_B_16_openai_cifar10_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "cifar10",
+   "OUT_DIR": "cells_det_draws/d3"
+  },
+  "est_seconds": 900
+ },
+ {
+  "label": "det_draw3_b16_stl10",
+  "outputs": [
+   "cells_det_draws/d3/clip_ViT_B_16_openai_stl10_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "stl10",
+   "OUT_DIR": "cells_det_draws/d3"
+  },
+  "est_seconds": 900
+ },
+ {
+  "label": "det_draw3_b16_pets",
+  "outputs": [
+   "cells_det_draws/d3/clip_ViT_B_16_openai_pets_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "pets",
+   "OUT_DIR": "cells_det_draws/d3"
+  },
+  "est_seconds": 900
+ },
+ {
+  "label": "det_draw3_b16_flowers",
+  "outputs": [
+   "cells_det_draws/d3/clip_ViT_B_16_openai_flowers_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "flowers",
+   "OUT_DIR": "cells_det_draws/d3"
+  },
+  "est_seconds": 900
+ },
+ {
+  "label": "det_pool3",
+  "command": [
+   "bash",
+   "-c",
+   "set -o pipefail; mkdir -p $REPRO/cells_det_draws/d3/pool && ln -sfn $REPRO/cells_grid/clip_ViT_B_32_openai_cifar10_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d3/pool/ && ln -sfn $REPRO/cells_grid/clip_ViT_B_32_openai_pets_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d3/pool/ && ln -sfn $REPRO/cells_grid/clip_ViT_B_32_openai_flowers_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d3/pool/ && ln -sfn $REPRO/cells_det_draws/d3/clip_ViT_B_16_openai_cifar10_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d3/pool/ && ln -sfn $REPRO/cells_det_draws/d3/clip_ViT_B_16_openai_stl10_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d3/pool/ && ln -sfn $REPRO/cells_det_draws/d3/clip_ViT_B_16_openai_pets_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d3/pool/ && ln -sfn $REPRO/cells_det_draws/d3/clip_ViT_B_16_openai_flowers_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d3/pool/"
+  ],
+  "env": {},
+  "est_seconds": 5,
+  "outputs": [
+   "cells_det_draws/d3/pool/clip_ViT_B_16_openai_flowers_qat_cc3m_contrast_preproj_w8a8.npz"
+  ]
+ },
+ {
+  "label": "det_draw4_b16_cifar10",
+  "outputs": [
+   "cells_det_draws/d4/clip_ViT_B_16_openai_cifar10_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "cifar10",
+   "OUT_DIR": "cells_det_draws/d4"
+  },
+  "est_seconds": 900
+ },
+ {
+  "label": "det_draw4_b16_stl10",
+  "outputs": [
+   "cells_det_draws/d4/clip_ViT_B_16_openai_stl10_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "stl10",
+   "OUT_DIR": "cells_det_draws/d4"
+  },
+  "est_seconds": 900
+ },
+ {
+  "label": "det_draw4_b16_pets",
+  "outputs": [
+   "cells_det_draws/d4/clip_ViT_B_16_openai_pets_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "pets",
+   "OUT_DIR": "cells_det_draws/d4"
+  },
+  "est_seconds": 900
+ },
+ {
+  "label": "det_draw4_b16_flowers",
+  "outputs": [
+   "cells_det_draws/d4/clip_ViT_B_16_openai_flowers_qat_cc3m_contrast_preproj_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_b16_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "TF32_CONV": "0",
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "flowers",
+   "OUT_DIR": "cells_det_draws/d4"
+  },
+  "est_seconds": 900
+ },
+ {
+  "label": "det_pool4",
+  "command": [
+   "bash",
+   "-c",
+   "set -o pipefail; mkdir -p $REPRO/cells_det_draws/d4/pool && ln -sfn $REPRO/cells_grid/clip_ViT_B_32_openai_cifar10_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d4/pool/ && ln -sfn $REPRO/cells_grid/clip_ViT_B_32_openai_pets_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d4/pool/ && ln -sfn $REPRO/cells_grid/clip_ViT_B_32_openai_flowers_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d4/pool/ && ln -sfn $REPRO/cells_det_draws/d4/clip_ViT_B_16_openai_cifar10_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d4/pool/ && ln -sfn $REPRO/cells_det_draws/d4/clip_ViT_B_16_openai_stl10_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d4/pool/ && ln -sfn $REPRO/cells_det_draws/d4/clip_ViT_B_16_openai_pets_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d4/pool/ && ln -sfn $REPRO/cells_det_draws/d4/clip_ViT_B_16_openai_flowers_qat_cc3m_contrast_preproj_w8a8.npz $REPRO/cells_det_draws/d4/pool/"
+  ],
+  "env": {},
+  "est_seconds": 5,
+  "outputs": [
+   "cells_det_draws/d4/pool/clip_ViT_B_16_openai_flowers_qat_cc3m_contrast_preproj_w8a8.npz"
+  ]
+ },
+ {
+  "label": "detection_canon",
+  "env": {
+   "OMP_NUM_THREADS": "8",
+   "DISFLIPS_SRC": "$REPRO/../src",
+   "BANK_DIR": "$REPRO/../feature_bank"
+  },
+  "command": [
+   "bash",
+   "-c",
+   "set -o pipefail; mkdir -p $REPRO/results/detection && python $REPRO/detection_pool.py $REPRO/cells_grid | tee $REPRO/results/detection/canon.tmp && mv $REPRO/results/detection/canon.tmp $REPRO/results/detection/canon.txt"
+  ],
+  "outputs": [
+   "results/detection/canon.txt"
+  ],
+  "est_seconds": 3600
+ },
+ {
+  "label": "detection_d1",
+  "env": {
+   "OMP_NUM_THREADS": "8",
+   "DISFLIPS_SRC": "$REPRO/../src",
+   "BANK_DIR": "$REPRO/../feature_bank"
+  },
+  "command": [
+   "bash",
+   "-c",
+   "set -o pipefail; mkdir -p $REPRO/results/detection && python $REPRO/detection_pool.py $REPRO/cells_det_draws/d1/pool | tee $REPRO/results/detection/d1.tmp && mv $REPRO/results/detection/d1.tmp $REPRO/results/detection/d1.txt"
+  ],
+  "outputs": [
+   "results/detection/d1.txt"
+  ],
+  "est_seconds": 3600
+ },
+ {
+  "label": "detection_d2",
+  "env": {
+   "OMP_NUM_THREADS": "8",
+   "DISFLIPS_SRC": "$REPRO/../src",
+   "BANK_DIR": "$REPRO/../feature_bank"
+  },
+  "command": [
+   "bash",
+   "-c",
+   "set -o pipefail; mkdir -p $REPRO/results/detection && python $REPRO/detection_pool.py $REPRO/cells_det_draws/d2/pool | tee $REPRO/results/detection/d2.tmp && mv $REPRO/results/detection/d2.tmp $REPRO/results/detection/d2.txt"
+  ],
+  "outputs": [
+   "results/detection/d2.txt"
+  ],
+  "est_seconds": 3600
+ },
+ {
+  "label": "detection_d3",
+  "env": {
+   "OMP_NUM_THREADS": "8",
+   "DISFLIPS_SRC": "$REPRO/../src",
+   "BANK_DIR": "$REPRO/../feature_bank"
+  },
+  "command": [
+   "bash",
+   "-c",
+   "set -o pipefail; mkdir -p $REPRO/results/detection && python $REPRO/detection_pool.py $REPRO/cells_det_draws/d3/pool | tee $REPRO/results/detection/d3.tmp && mv $REPRO/results/detection/d3.tmp $REPRO/results/detection/d3.txt"
+  ],
+  "outputs": [
+   "results/detection/d3.txt"
+  ],
+  "est_seconds": 3600
+ },
+ {
+  "label": "detection_d4",
+  "env": {
+   "OMP_NUM_THREADS": "8",
+   "DISFLIPS_SRC": "$REPRO/../src",
+   "BANK_DIR": "$REPRO/../feature_bank"
+  },
+  "command": [
+   "bash",
+   "-c",
+   "set -o pipefail; mkdir -p $REPRO/results/detection && python $REPRO/detection_pool.py $REPRO/cells_det_draws/d4/pool | tee $REPRO/results/detection/d4.tmp && mv $REPRO/results/detection/d4.tmp $REPRO/results/detection/d4.txt"
+  ],
+  "outputs": [
+   "results/detection/d4.txt"
+  ],
+  "est_seconds": 3600
+ },
+ {
+  "label": "fullft_v1000_r50_gtsrb",
+  "outputs": [
+   "cells_fullft/v1000/r50_gtsrb_fullft_qat_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "run_patched.py",
+   "../src/gen_fullft_qat.py"
+  ],
+  "env": {
+   "OUT_DIR": "cells_fullft/v1000",
+   "BITS": "8",
+   "BACKBONE": "r50",
+   "DATASET": "gtsrb",
+   "Q_ITERS": "1000",
+   "Q_LR": "1e-4",
+   "DISFLIPS_CACHE": "../experiments/fullft_bench/ds_cache"
+  },
+  "est_seconds": 2000
+ },
+ {
+  "label": "fullft_v1000_r50_cifar10",
+  "outputs": [
+   "cells_fullft/v1000/r50_cifar10_fullft_qat_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "run_patched.py",
+   "../src/gen_fullft_qat.py"
+  ],
+  "env": {
+   "OUT_DIR": "cells_fullft/v1000",
+   "BITS": "8",
+   "BACKBONE": "r50",
+   "DATASET": "cifar10",
+   "Q_ITERS": "1000",
+   "Q_LR": "1e-4",
+   "DISFLIPS_CACHE": "../experiments/fullft_bench/ds_cache"
+  },
+  "est_seconds": 2000
+ },
+ {
+  "label": "fullft_v1000_r50_eurosat",
+  "outputs": [
+   "cells_fullft/v1000/r50_eurosat_fullft_qat_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "run_patched.py",
+   "../src/gen_fullft_qat.py"
+  ],
+  "env": {
+   "OUT_DIR": "cells_fullft/v1000",
+   "BITS": "8",
+   "BACKBONE": "r50",
+   "DATASET": "eurosat",
+   "Q_ITERS": "1000",
+   "Q_LR": "1e-4",
+   "DISFLIPS_CACHE": "../experiments/fullft_bench/ds_cache"
+  },
+  "est_seconds": 2000
+ },
+ {
+  "label": "fullft_v1000_vit_gtsrb",
+  "outputs": [
+   "cells_fullft/v1000/vit_gtsrb_fullft_qat_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "run_patched.py",
+   "../src/gen_fullft_qat.py"
+  ],
+  "env": {
+   "OUT_DIR": "cells_fullft/v1000",
+   "BITS": "8",
+   "BACKBONE": "vit",
+   "DATASET": "gtsrb",
+   "Q_ITERS": "1000",
+   "Q_LR": "1e-4",
+   "DISFLIPS_CACHE": "../experiments/fullft_bench/ds_cache"
+  },
+  "est_seconds": 3000
+ },
+ {
+  "label": "fullft_v1000_vit_cifar10",
+  "outputs": [
+   "cells_fullft/v1000/vit_cifar10_fullft_qat_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "run_patched.py",
+   "../src/gen_fullft_qat.py"
+  ],
+  "env": {
+   "OUT_DIR": "cells_fullft/v1000",
+   "BITS": "8",
+   "BACKBONE": "vit",
+   "DATASET": "cifar10",
+   "Q_ITERS": "1000",
+   "Q_LR": "1e-4",
+   "DISFLIPS_CACHE": "../experiments/fullft_bench/ds_cache"
+  },
+  "est_seconds": 3000
+ },
+ {
+  "label": "fullft_v1000_vit_eurosat",
+  "outputs": [
+   "cells_fullft/v1000/vit_eurosat_fullft_qat_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "run_patched.py",
+   "../src/gen_fullft_qat.py"
+  ],
+  "env": {
+   "OUT_DIR": "cells_fullft/v1000",
+   "BITS": "8",
+   "BACKBONE": "vit",
+   "DATASET": "eurosat",
+   "Q_ITERS": "1000",
+   "Q_LR": "1e-4",
+   "DISFLIPS_CACHE": "../experiments/fullft_bench/ds_cache"
+  },
+  "est_seconds": 3000
+ },
+ {
+  "label": "fullft_d1_r50_cifar10",
+  "outputs": [
+   "cells_fullft/d1/r50_cifar10_fullft_qat_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "run_patched.py",
+   "../src/gen_fullft_qat.py"
+  ],
+  "env": {
+   "OUT_DIR": "cells_fullft/d1",
+   "BITS": "8",
+   "BACKBONE": "r50",
+   "DATASET": "cifar10",
+   "DISFLIPS_CACHE": "../experiments/fullft_bench/ds_cache"
+  },
+  "est_seconds": 1500
+ },
+ {
+  "label": "fullft_d2_vit_eurosat",
+  "outputs": [
+   "cells_fullft/d2/vit_eurosat_fullft_qat_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "run_patched.py",
+   "../src/gen_fullft_qat.py"
+  ],
+  "env": {
+   "OUT_DIR": "cells_fullft/d2",
+   "BITS": "8",
+   "BACKBONE": "vit",
+   "DATASET": "eurosat",
+   "DISFLIPS_CACHE": "../experiments/fullft_bench/ds_cache"
+  },
+  "est_seconds": 2400
+ },
+ {
+  "label": "fullft_ep3d1_vit_cifar10",
+  "outputs": [
+   "cells_fullft/ep3d1/vit_cifar10_fullft_qat_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "run_patched.py",
+   "../src/gen_fullft_qat.py"
+  ],
+  "env": {
+   "OUT_DIR": "cells_fullft/ep3d1",
+   "BITS": "8",
+   "BACKBONE": "vit",
+   "DATASET": "cifar10",
+   "FP_EPOCHS": "3",
+   "DISFLIPS_CACHE": "../experiments/fullft_bench/ds_cache"
+  },
+  "est_seconds": 1800
+ },
+ {
+  "label": "fullft_july_r50_eurosat",
+  "command": [
+   "python",
+   "../experiments/fullft_bench/gen_fullft_qat_cluster.py"
+  ],
+  "env": {
+   "BITS": "8",
+   "BACKBONE": "r50",
+   "DATASET": "eurosat",
+   "OUT_DIR": "cells_fullft/july",
+   "DISFLIPS_CACHE": "../experiments/fullft_bench/ds_cache"
+  },
+  "outputs": [
+   "cells_fullft/july/r50_eurosat_fullft_qat_w8a8.npz"
+  ],
+  "est_seconds": 1800
+ },
+ {
+  "label": "families_fullft_cells",
+  "command": [
+   "bash",
+   "-c",
+   "mkdir -p $REPRO/cells_families_fullft && ln -sfn $REPRO/cells_fullft/v1000/r50_gtsrb_fullft_qat_w8a8.npz $REPRO/cells_families_fullft/ && ln -sfn $REPRO/cells_fullft/d1/r50_cifar10_fullft_qat_w8a8.npz $REPRO/cells_families_fullft/ && ln -sfn $REPRO/cells_fullft/july/r50_eurosat_fullft_qat_w8a8.npz $REPRO/cells_families_fullft/ && ln -sfn $REPRO/cells_fullft/v1000/vit_gtsrb_fullft_qat_w8a8.npz $REPRO/cells_families_fullft/ && ln -sfn $REPRO/cells_fullft/ep3d1/vit_cifar10_fullft_qat_w8a8.npz $REPRO/cells_families_fullft/ && ln -sfn $REPRO/cells_fullft/d2/vit_eurosat_fullft_qat_w8a8.npz $REPRO/cells_families_fullft/"
+  ],
+  "env": {},
+  "outputs": [
+   "cells_families_fullft/vit_eurosat_fullft_qat_w8a8.npz"
+  ],
+  "est_seconds": 5
+ },
+ {
+  "label": "families_vit",
+  "env": {
+   "BANK": "bank",
+   "OUT": "$REPRO/results/families/vit.json",
+   "DISFLIPS_SRC": "$REPRO/../src",
+   "BANK_DIR": "$REPRO/../feature_bank"
+  },
+  "command": [
+   "bash",
+   "-c",
+   "set -o pipefail; mkdir -p $REPRO/results/families && python $REPRO/families_pooled.py $REPRO/cells_families_fullft | tee $REPRO/results/families/vit.txt"
+  ],
+  "outputs": [
+   "results/families/vit.json"
+  ],
+  "est_seconds": 1800
+ },
+ {
+  "label": "families_cnn",
+  "env": {
+   "OUT": "$REPRO/results/families/cnn.json",
+   "DISFLIPS_SRC": "$REPRO/../src",
+   "BANK_DIR": "$REPRO/../feature_bank"
+  },
+  "command": [
+   "bash",
+   "-c",
+   "set -o pipefail; mkdir -p $REPRO/results/families && python $REPRO/families_pooled.py $REPRO/cells_families_fullft | tee $REPRO/results/families/cnn.txt"
+  ],
+  "outputs": [
+   "results/families/cnn.json"
+  ],
+  "est_seconds": 1800
+ },
+ {
+  "label": "fig3_cell",
+  "outputs": [
+   "cells_fig3/clip_ViT_B_16_openai_cifar10_s0_ptq_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_ablation_offline.py"
+  ],
+  "env": {
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "cifar10",
+   "MODE": "ptq",
+   "SEED": "0",
+   "N_ITERS": "100",
+   "LR": "1e-6",
+   "BATCH": "64",
+   "OUT_DIR": "cells_fig3",
+   "TF32_CONV": "0"
+  },
+  "est_seconds": 600
+ },
+ {
+  "label": "fig2a_ptq_cifar100",
+  "outputs": [
+   "cells_fig3/clip_ViT_B_16_openai_cifar100_s0_ptq_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_ablation_offline.py"
+  ],
+  "env": {
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "cifar100",
+   "MODE": "ptq",
+   "SEED": "0",
+   "N_ITERS": "100",
+   "LR": "1e-6",
+   "BATCH": "64",
+   "OUT_DIR": "cells_fig3",
+   "TF32_CONV": "0"
+  },
+  "est_seconds": 600
+ },
+ {
+  "label": "fig2a_ptq_eurosat",
+  "outputs": [
+   "cells_fig3/clip_ViT_B_16_openai_eurosat_s0_ptq_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_ablation_offline.py"
+  ],
+  "env": {
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "eurosat",
+   "MODE": "ptq",
+   "SEED": "0",
+   "N_ITERS": "100",
+   "LR": "1e-6",
+   "BATCH": "64",
+   "OUT_DIR": "cells_fig3",
+   "TF32_CONV": "0"
+  },
+  "est_seconds": 600
+ },
+ {
+  "label": "fig2a_ptq_gtsrb",
+  "outputs": [
+   "cells_fig3/clip_ViT_B_16_openai_gtsrb_s0_ptq_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_clip_ablation_offline.py"
+  ],
+  "env": {
+   "MODEL": "ViT-B-16",
+   "PRETRAINED": "openai",
+   "DATASET": "gtsrb",
+   "MODE": "ptq",
+   "SEED": "0",
+   "N_ITERS": "100",
+   "LR": "1e-6",
+   "BATCH": "64",
+   "OUT_DIR": "cells_fig3",
+   "TF32_CONV": "0"
+  },
+  "est_seconds": 600
+ },
+ {
+  "label": "fig2_llm_qwen15b_arc",
+  "outputs": [
+   "cells_fig2/data/llm_qwen15b_arcmixed_qat_matched_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "run_patched.py",
+   "../src/gen_llm_arc_matched_qwen.py"
+  ],
+  "env": {
+   "OUT_BASE": "cells_fig2",
+   "OUT_DIR": "cells_fig2/data",
+   "PYTHONPATH": "../src",
+   "N_QS": "3500",
+   "BATCH": "16"
+  },
+  "est_seconds": 2400
+ },
+ {
+  "label": "fig2_llm_llama3b_triviaqa_qat",
+  "outputs": [
+   "cells_fig2/data/llm_llama3b_triviaqa_qat_matched_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "run_patched.py",
+   "../src/gen_llm_triviaqa_qat_matched_llama.py"
+  ],
+  "env": {
+   "OUT_BASE": "cells_fig2",
+   "OUT_DIR": "cells_fig2/data",
+   "PYTHONPATH": "../src"
+  },
+  "est_seconds": 4800
+ },
+ {
+  "label": "fig2_vlm_qwenvl_okvqa_qat",
+  "outputs": [
+   "cells_fig2/data/vlm_qwen25vl_3b_okvqa_qat_matched_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "run_patched.py",
+   "../src/gen_vlm_okvqa_qat_matched.py"
+  ],
+  "env": {
+   "OUT_BASE": "cells_fig2",
+   "OUT_DIR": "cells_fig2/data",
+   "PYTHONPATH": "../src"
+  },
+  "est_seconds": 4800
+ },
+ {
+  "label": "fig2_lvlm_llava_ai2d_teacher",
+  "outputs": [
+   "cells_fig2/data/lvlm_llava15_7b_ai2d_teacher_tmp.npz"
+  ],
+  "command": [
+   "python",
+   "run_patched.py",
+   "../src/gen_lvlm_llava_ai2d_qat_matched.py"
+  ],
+  "env": {
+   "OUT_BASE": "cells_fig2",
+   "OUT_DIR": "cells_fig2/data",
+   "PYTHONPATH": "../src",
+   "PHASE": "teacher",
+   "N_QS": "3088",
+   "BATCH": "4"
+  },
+  "est_seconds": 3600
+ },
+ {
+  "label": "fig2_lvlm_llava_ai2d_student",
+  "outputs": [
+   "cells_fig2/data/lvlm_llava15_7b_ai2d_qat_matched_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "run_patched.py",
+   "../src/gen_lvlm_llava_ai2d_qat_matched.py"
+  ],
+  "env": {
+   "OUT_BASE": "cells_fig2",
+   "OUT_DIR": "cells_fig2/data",
+   "PYTHONPATH": "../src",
+   "PHASE": "student",
+   "N_QS": "3088",
+   "BATCH": "4"
+  },
+  "est_seconds": 4800
+ },
+ {
+  "label": "deploy_gptq_w8a8_b32_gtsrb",
+  "outputs": [
+   "cells_deployment_quant/clip_ViT_B_32_openai_gtsrb_gptq_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_quant_methods_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "MODEL": "ViT-B-32",
+   "PRETRAINED": "openai",
+   "DATASET": "gtsrb",
+   "OUT_DIR": "cells_deployment_quant",
+   "METHOD": "gptq",
+   "W_BITS": "8",
+   "A_BITS": "8"
+  },
+  "est_seconds": 900
+ },
+ {
+  "label": "deploy_smoothquant_w8a8_b32_gtsrb",
+  "outputs": [
+   "cells_deployment_quant/clip_ViT_B_32_openai_gtsrb_smoothquant_w8a8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_quant_methods_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "MODEL": "ViT-B-32",
+   "PRETRAINED": "openai",
+   "DATASET": "gtsrb",
+   "OUT_DIR": "cells_deployment_quant",
+   "METHOD": "smoothquant",
+   "W_BITS": "8",
+   "A_BITS": "8"
+  },
+  "est_seconds": 900
+ },
+ {
+  "label": "deploy_awq_w8_b32_gtsrb",
+  "outputs": [
+   "cells_deployment_quant/clip_ViT_B_32_openai_gtsrb_awq_w8.npz"
+  ],
+  "command": [
+   "python",
+   "gen_awq_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "MODEL": "ViT-B-32",
+   "PRETRAINED": "openai",
+   "DATASET": "gtsrb",
+   "OUT_DIR": "cells_deployment_quant",
+   "W_BITS": "8"
+  },
+  "est_seconds": 900
+ },
+ {
+  "label": "deploy_awq_w6_b32_gtsrb",
+  "outputs": [
+   "cells_deployment_quant/clip_ViT_B_32_openai_gtsrb_awq_w6.npz"
+  ],
+  "command": [
+   "python",
+   "gen_awq_offline.py"
+  ],
+  "env": {
+   "CC3M_MODE": "pixparse",
+   "CC3M_SHARD_IDS": "0,1",
+   "MODEL": "ViT-B-32",
+   "PRETRAINED": "openai",
+   "DATASET": "gtsrb",
+   "OUT_DIR": "cells_deployment_quant",
+   "W_BITS": "6"
+  },
+  "est_seconds": 900
+ },
+ {
+  "label": "deploy_clip_bnb_int8_gtsrb",
+  "outputs": [
+   "cells_deployment_bnb/data/clip_b16_bnb_int8_gtsrb.npz",
+   "cells_deployment_bnb/data/clip_l14_bnb_int8_gtsrb.npz"
+  ],
+  "command": [
+   "python",
+   "run_patched.py",
+   "../src/gen_clip_gtsrb_bnb_int8.py"
+  ],
+  "env": {
+   "OUT_BASE": "cells_deployment_bnb",
+   "OUT_DIR": "cells_deployment_bnb/data",
+   "PYTHONPATH": "pyextra:../src"
+  },
+  "est_seconds": 2400
+ }
+]
